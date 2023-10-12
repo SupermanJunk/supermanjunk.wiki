@@ -1,5 +1,5 @@
 Moving can be a daunting task, regardless of the distance. Whether you're relocating across the city or just down the street, the logistics of packing, transporting, and unpacking can be overwhelming. This is where Superman Junk and Moving steps in, ready to make your [Moving service in Stamford CT ](https://goo.gl/maps/RnW1SRYzwohtTMrf8) as smooth as possible.
-
+![Junk removal company in Stamford CT](https://supermanjunkandmoving.com/)
 ## **Services**
 
 •	Local Movers
